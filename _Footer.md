@@ -1,1 +1,1 @@
-neomiami marketplace
+neomiami marketplace community wiki
